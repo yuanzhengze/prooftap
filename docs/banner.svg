@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="ProofTap 改稿台">
+  <rect width="1280" height="280" fill="#3a403c"/>
+  <rect x="0" y="0" width="8" height="280" fill="#b4332a"/>
+  <path d="M72 78 H126" stroke="#b4332a" stroke-width="4" stroke-linecap="square"/>
+  <path d="M126 78 L118 70 L118 86 Z" fill="#b4332a"/>
+  <text x="72" y="148" fill="#f3f5f2" font-family="Songti SC, STSong, serif" font-size="64" font-weight="700">改稿台</text>
+  <text x="74" y="188" fill="#c5cdc6" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="22" letter-spacing="3">ProofTap</text>
+  <text x="72" y="232" fill="#f3f5f2" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="20">在预览里改字，保存后写回原来的 HTML。</text>
+  <rect x="860" y="48" width="348" height="184" fill="#f6f7f4"/>
+  <rect x="860" y="48" width="348" height="10" fill="#b4332a"/>
+  <text x="888" y="108" fill="#1b1d1b" font-family="Songti SC, STSong, serif" font-size="28">先改这一页试试</text>
+  <text x="888" y="148" fill="#3f4541" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="16">点中文字，直接改。</text>
+  <text x="888" y="176" fill="#3f4541" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="16">保存后写回原文件。</text>
+  <rect x="888" y="196" width="92" height="8" fill="#b4332a"/>
+</svg>
