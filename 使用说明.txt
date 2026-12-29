@@ -1,4 +1,4 @@
-改稿台 — 三步就能用
+ProofTap · 改稿台 — 三步就能用
 
 1. Mac 双击「打开改稿台.command」。Windows 双击「打开改稿台.bat」。
    如果提示需要 Python，先安装 Python 3，再双击一次。
