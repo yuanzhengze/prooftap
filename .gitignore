@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+*.tmp
+文稿/*
+!文稿/示例.html
