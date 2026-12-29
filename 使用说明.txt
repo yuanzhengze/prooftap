@@ -15,3 +15,6 @@ ProofTap · 改稿台 — 三步就能用
 - 用完后，回到那个窗口按 Control+C。
 - 图片要和 HTML 放在同一个文件夹里，预览才能显示。
 - 第一次保存时，旁边会留下一个 .bak 备份。
+
+手机：下载 https://github.com/yuanzhengze/prooftap/releases/latest/download/ProofTap.apk 安装。
+在微信、飞书里打开 HTML 时，选「更多打开方式」，再选 ProofTap。

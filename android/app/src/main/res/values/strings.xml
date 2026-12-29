@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProofTap</string>
+    <string name="brand_cn">改稿台</string>
+    <string name="brand_en">ProofTap</string>
+    <string name="lead">Tap the words on the page, then save them back into the original HTML.</string>
+    <string name="open_html">Open an HTML file</string>
+    <string name="open_sample">Try the sample page</string>
+    <string name="open_folder">Open a folder so nearby images can load</string>
+    <string name="hint_home">The phone only grants the file you pick. Images next to the HTML show up after you open the folder that holds them.</string>
+    <string name="recent_heading">Recent files</string>
+    <string name="recent_empty">Nothing opened yet. Start with the sample, or pick an HTML file.</string>
+    <string name="folder_heading">Files in this folder</string>
+    <string name="folder_count">%d HTML files</string>
+    <string name="folder_empty">This folder has no HTML files.</string>
+    <string name="folder_unreadable">This folder cannot be read.</string>
+    <string name="sample_name">Sample page</string>
+    <string name="recent_permission_lost">ProofTap can no longer open that file. Pick it again from the phone.</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="status_saved">Saved</string>
+    <string name="status_unsaved">Unsaved</string>
+    <string name="status_saving">Saving</string>
+    <string name="editor_hint">Tap any sentence to edit it. Save sits at the bottom of the screen.</string>
+    <string name="images_unreadable">This page points to images next to the HTML, but ProofTap can only read the file you opened. Those pictures stay blank: %1$s. Open the folder that holds the HTML if you need to see them.</string>
+    <string name="images_loaded">Nearby images were readable and are shown in the preview.</string>
+    <string name="write_not_granted">This file was opened without write access. Saving will offer a copy instead of overwriting the original.</string>
+    <string name="open_failed">This file could not be opened.</string>
+    <string name="incoming_not_html">This is not an HTML file, so ProofTap cannot open it.</string>
+    <string name="incoming_unreadable">The other app did not hand this file to ProofTap.</string>
+    <string name="save_failed">Save failed.</string>
+    <string name="saved_text">Wrote the edited text back. %1$s</string>
+    <string name="saved_page">The page structure no longer matched the source, so the whole page was written back. %1$s</string>
+    <string name="saved_copy">Saved a copy.</string>
+    <string name="backup_sidecar">Backup kept as %1$s.</string>
+    <string name="backup_app">A backup of the previous file is in ProofTap storage: %1$s.</string>
+    <string name="save_copy_title">Cannot write the original file</string>
+    <string name="save_copy_message">The picker did not grant write access, or the original location refused the save. You can save a copy instead. A backup of the previous content is already kept in the app.</string>
+    <string name="save_copy_action">Save a copy</string>
+    <string name="cancel">Cancel</string>
+    <string name="unsaved_title">Unsaved edits</string>
+    <string name="unsaved_message">This page still has unsaved changes. Leave without saving?</string>
+    <string name="unsaved_leave">Leave</string>
+    <string name="unsaved_stay">Keep editing</string>
+    <string name="structure_mismatch">This page and the source file do not line up. Saving will write the whole page back and keep a backup.</string>
+</resources>

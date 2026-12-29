@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="desk">#3a403c</color>
+    <color name="desk_ink">#f3f5f2</color>
+    <color name="desk_muted">#c5cdc6</color>
+    <color name="sheet">#f6f7f4</color>
+    <color name="ink">#1b1d1b</color>
+    <color name="muted">#3f4541</color>
+    <color name="line">#c5c8c2</color>
+    <color name="proof">#b4332a</color>
+    <color name="proof_soft">#f6e4e1</color>
+    <color name="proof_ink">#6d2a24</color>
+    <color name="white">#ffffff</color>
+    <color name="bar_press">#eceee9</color>
+</resources>

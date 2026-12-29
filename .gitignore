@@ -5,3 +5,10 @@ __pycache__/
 *.tmp
 文稿/*
 !文稿/示例.html
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+dist/

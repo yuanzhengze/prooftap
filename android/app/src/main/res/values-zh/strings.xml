@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProofTap</string>
+    <string name="brand_cn">改稿台</string>
+    <string name="brand_en">ProofTap</string>
+    <string name="lead">在预览里直接改字，保存后写回原来的 HTML 文件。</string>
+    <string name="open_html">打开 HTML 文件</string>
+    <string name="open_sample">先打开样例试试</string>
+    <string name="open_folder">打开文件夹，才能显示旁边的图片</string>
+    <string name="hint_home">系统通常只授权你点中的那一个文件。图片要和 HTML 放在一起，并且打开那个文件夹，预览才能显示。</string>
+    <string name="recent_heading">最近打开</string>
+    <string name="recent_empty">还没有打开过文件。可以先看样例，或从手机里选一份 HTML。</string>
+    <string name="folder_heading">这个文件夹里的文稿</string>
+    <string name="folder_count">%d 个 HTML 文件</string>
+    <string name="folder_empty">这个文件夹里还没有 HTML。</string>
+    <string name="folder_unreadable">这个文件夹读不出来。</string>
+    <string name="sample_name">样例页</string>
+    <string name="recent_permission_lost">已经打不开这份文件了。请重新从手机里选择一次。</string>
+    <string name="back">返回</string>
+    <string name="save">保存</string>
+    <string name="status_saved">已保存</string>
+    <string name="status_unsaved">未保存</string>
+    <string name="status_saving">保存中</string>
+    <string name="editor_hint">点页面上的文字就能改。改完点屏幕下方的保存。</string>
+    <string name="images_unreadable">这页引用了 HTML 旁边的图片，但改稿台目前只能读到你打开的这一个文件，所以这些图显示不出来：%1$s。如果要看图，请改用「打开文件夹」。</string>
+    <string name="images_loaded">旁边的图片可以读取，已经显示在预览里。</string>
+    <string name="write_not_granted">这次打开没有写回权限。保存时会请你另存一份，而不会覆盖原文件。</string>
+    <string name="open_failed">这个文件打不开。</string>
+    <string name="incoming_not_html">这不是 HTML 文件，改稿台打不开。</string>
+    <string name="incoming_unreadable">其他应用没有把这份文件交给改稿台。</string>
+    <string name="save_failed">保存失败。</string>
+    <string name="saved_text">已把改过的字写回去。%1$s</string>
+    <string name="saved_page">页面结构和源文件对不上，已整页写回，并留下备份。%1$s</string>
+    <string name="saved_copy">已另存一份。</string>
+    <string name="backup_sidecar">备份留在 %1$s。</string>
+    <string name="backup_app">改之前的内容已备份到改稿台里：%1$s。</string>
+    <string name="save_copy_title">写不回原来的文件</string>
+    <string name="save_copy_message">系统没有给写回权限，或原位置拒绝写入。可以另存一份。改之前的内容已经在应用里留了备份。</string>
+    <string name="save_copy_action">另存一份</string>
+    <string name="cancel">取消</string>
+    <string name="unsaved_title">还有没保存的修改</string>
+    <string name="unsaved_message">这一页改过了，确定不保存就返回？</string>
+    <string name="unsaved_leave">不保存，返回</string>
+    <string name="unsaved_stay">继续改</string>
+    <string name="structure_mismatch">这个页面结构和源文件不完全一致，保存时会整页写回，并留下备份。</string>
+</resources>
